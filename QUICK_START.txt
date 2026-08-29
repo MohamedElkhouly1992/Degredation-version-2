@@ -1,0 +1,34 @@
+HVAC DEGRADATION + EMS OPTIMIZER V2
+===================================
+
+WINDOWS - EASIEST METHOD
+1. Extract the ZIP to a normal local folder (avoid OneDrive/network folders at first).
+2. Recommended: install 64-bit Python 3.11 from python.org and enable the Python Launcher.
+3. Double-click: install_and_run.bat
+4. The script creates an isolated .venv, installs requirements, and starts Streamlit.
+5. If setup is already complete, use run_app.bat next time.
+
+MANUAL METHOD
+cd HVAC_Degradation_EMS_Optimizer_V2
+py -3.11 -m venv .venv
+.venv\Scripts\activate
+python -m pip install --upgrade pip setuptools wheel
+pip install -r requirements.txt
+python -m streamlit run app.py
+
+DIRECT STREAMLIT COMMAND
+streamlit run app.py
+
+IF STREAMLIT DOES NOT OPEN A BROWSER
+Look at the Local URL printed in the terminal, usually:
+http://localhost:8501
+
+IMPORTANT WINDOWS TROUBLESHOOTING
+- Use 64-bit Python.
+- A fresh virtual environment is strongly recommended.
+- Do not install this into the same environment that previously had broken NumPy/Pandas/PyArrow DLLs.
+- If imports fail, delete the .venv folder and run install_and_run.bat again.
+- This V2 app does NOT require scikit-learn or SciPy.
+
+DATA
+Upload ALL DATA.csv alone, or upload multiple DesignBuilder CSV exports. The software cleans the unit row and merges files by Date/Time.

@@ -1,0 +1,6 @@
+decision_variable,default_lower,default_upper,unit,interpretation
+zone_setpoint_offset_c,0.0,2.0,degC,positive value relaxes cooling setpoint
+chw_reset_c,0.0,3.0,degC,positive value raises chilled-water supply temperature
+fan_static_pressure_ratio,0.75,1.00,ratio,static-pressure reset relative to baseline
+filter_maint_threshold,0.50,0.95,DI,condition-based replacement trigger
+fouling_maint_threshold,0.50,0.95,DI,condition-based cleaning trigger

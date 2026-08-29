@@ -1,0 +1,7 @@
+parameter,recommended_start_min,recommended_start_max,unit,status
+filter_dirty_dp_pa,180,350,Pa,scenario range - justify/calibrate
+filter_max_days,240,540,days,scenario range - justify/calibrate
+filter_exponent,1.0,2.0,-,scenario range - justify/calibrate
+fouling_max_days,365,900,days,scenario range - justify/calibrate
+max_cop_loss,0.08,0.30,fraction,scenario range - justify/calibrate
+max_capacity_loss,0.04,0.20,fraction,scenario range - justify/calibrate
